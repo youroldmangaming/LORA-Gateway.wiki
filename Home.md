@@ -1,4 +1,12 @@
+http://10.130.1.1
+u:root
+p:dragino
+
+
+
 ### # dragino-180016 ssh
+
+
 
 1/ Plug into router via eth0
 2/ Setup as a wifi client
