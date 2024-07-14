@@ -93,13 +93,13 @@ RX | 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
 `-2 --dual     dual transfer`
 `-4 --quad     quad transfer`
 
-`root@pi5:~/spidev-test# ./spidev_test -v`
-`spi mode: 0x0`
-`bits per word: 8`
-`max speed: 500000 Hz (500 KHz)`
-`TX | FF FF FF FF FF FF 40 00 00 00 00 95 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F0 0D  | ......@.......................`
-`RX | FF FF FF FF FF FF 40 00 00 00 00 95 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F0 0D  | ......@.......................`
-`root@pi5:~/spidev-test# `
+```root@pi5:~/spidev-test# ./spidev_test -v```
+```spi mode: 0x0```
+```bits per word: 8```
+```max speed: 500000 Hz (500 KHz)```
+```TX | FF FF FF FF FF FF 40 00 00 00 00 95 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F0 0D  | ......@.......................```
+```RX | FF FF FF FF FF FF 40 00 00 00 00 95 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F0 0D  | ......@.......................```
+```root@pi5:~/spidev-test# ```
 
 
 
