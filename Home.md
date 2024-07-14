@@ -28,3 +28,25 @@ ssh -oKexAlgorithms=+diffie-hellman-group1-sha1 -oHostKeyAlgorithms=+ssh-rsa,ssh
 
 ssh -oKexAlgorithms=+diffie-hellman-group1-sha1 -oHostKeyAlgorithms=+ssh-rsa,ssh-dss root@192.168.178.49
 
+--------------------------
+Things Network Setup
+
+
+
+
+
+--------------------------
+Lora Hat Raspberry Pi SX126x
+
+https://pinout.xyz/pinout/pin19_gpio10/
+
+On RPi and other pin-compatible boards, connect pin 19 (BCM 10 = MOSI) to pin 21 (BCM 9 = MISO) to form a loopback connection
+
+
+![raspi-spi](https://github.com/user-attachments/assets/91394860-6c12-415f-8986-689c7eb69667)
+
+
+
+
+
+
