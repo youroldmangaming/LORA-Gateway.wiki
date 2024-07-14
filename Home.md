@@ -72,28 +72,34 @@ RX | 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
 
 
 
-$ ./spidev_test -?
-usage: ./spidev_test [-DsbdlHOLC3]
--D --device   device to use (default /dev/spidev1.1)
--s --speed    max speed (Hz)
--d --delay    delay (usec)
--b --bpw      bits per word
--i --input    input data from a file (e.g. "test.bin")
--o --output   output data to a file (e.g. "results.bin")
--l --loop     loopback
--H --cpha     clock phase
--O --cpol     clock polarity
--L --lsb      least significant bit first
--C --cs-high  chip select active high
--3 --3wire    SI/SO signals shared
--v --verbose  Verbose (show tx buffer)
--p            Send data (e.g. "1234\xde\xad")
--N --no-cs    no chip select
--R --ready    slave pulls low to pause
--2 --dual     dual transfer
--4 --quad     quad transfer
+`$ ./spidev_test -?`
+`usage: ./spidev_test [-DsbdlHOLC3]`
+`-D --device   device to use (default /dev/spidev1.1)`
+`-s --speed    max speed (Hz)`
+`-d --delay    delay (usec)`
+`-b --bpw      bits per word`
+`-i --input    input data from a file (e.g. "test.bin")`
+`-o --output   output data to a file (e.g. "results.bin")`
+`-l --loop     loopback`
+`-H --cpha     clock phase`
+`-O --cpol     clock polarity`
+`-L --lsb      least significant bit first`
+`-C --cs-high  chip select active high`
+`-3 --3wire    SI/SO signals shared`
+`-v --verbose  Verbose (show tx buffer)`
+`-p            Send data (e.g. "1234\xde\xad")`
+`-N --no-cs    no chip select`
+`-R --ready    slave pulls low to pause`
+`-2 --dual     dual transfer`
+`-4 --quad     quad transfer`
 
-
+`root@pi5:~/spidev-test# ./spidev_test -v`
+`spi mode: 0x0`
+`bits per word: 8`
+`max speed: 500000 Hz (500 KHz)`
+`TX | FF FF FF FF FF FF 40 00 00 00 00 95 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F0 0D  | ......@.......................`
+`RX | FF FF FF FF FF FF 40 00 00 00 00 95 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F0 0D  | ......@.......................`
+`root@pi5:~/spidev-test# `
 
 
 
