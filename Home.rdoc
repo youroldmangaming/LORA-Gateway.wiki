@@ -40,21 +40,10 @@ Rasp Pi OS Setup
 
 sudo apt install libgpiod-dev libyaml-cpp-dev libbluetooth-dev openssl libssl-dev libulfius-dev liborcania-dev libulfius2.7
 
---
-version: "3.7"
+wget https://github.com/meshtastic/firmware/releases/download/v2.3.13.83f5ba0/meshtasticd_2.3.13.83f5ba0_arm64.deb
 
-services:
-  meshtastic-node:
-    build: .
-    deploy:
-      mode: replicated
-      replicas: 4
-    networks:
-      - mesh
+sudo apt install ./meshtasticd_2.3.13.83f5ba0_amd64.deb
 
-networks:
-  mesh:
---
 
 sudo raspi-config nonint set_config_var dtparam=spi on /boot/firmware/config.txt
 
@@ -72,7 +61,11 @@ sudo raspi-config nonint do_serial_cons 1
 
 sudo reboot
 
-sudo apt install ./meshtasticd_2.3.10.d19607b_arm64.deb
+dmesg | grep tty
+
+> Build meshtastic image
+> docker-compose
+
 
 
 
