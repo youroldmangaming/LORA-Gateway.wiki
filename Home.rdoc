@@ -137,7 +137,7 @@ RX | 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
 ```RX | FF FF FF FF FF FF 40 00 00 00 00 95 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F0 0D  | ......@.......................```
 ```root@pi5:~/spidev-test# ```
 
-
+https://github.com/meshtastic/meshtastic/blob/d6c502678b2325dd0933dc1f8624fdfa6582b8be/docs/hardware/devices/linux-native-hardware/linux-native-hardware.mdx#L98
 
 
 
